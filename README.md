@@ -76,6 +76,7 @@ GeoJSON utilities that will make your life easier.
 * [featureserver](https://github.com/featureserver/featureserver): An open source Esri-Style Feature Server
 * [geojson minify](https://open-innovations.github.io/geojson-minify/): Minifier (compressor) to reduce file sizes
 * [Stopwatch Transit](https://transit.shivrajsinh.in): Open public transit timetables, stop lookups, and GeoJSON route shapes across 120+ transit networks
+* [Nominatim OSM Geocoding MCP](https://github.com/theluckystrike/nominatim-osm-geocoding-mcp) - Zero-key MCP server for OpenStreetMap forward and reverse geocoding with GeoJSON boundary outputs ([hosted](https://mcpstamp.com/free-servers/nominatim-osm-geocoding-mcp/))
 
 ### conversion
 
