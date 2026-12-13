@@ -141,6 +141,8 @@ GeoJSON utilities that will make your life easier.
 * [france-geojson](https://github.com/gregoiredavid/france-geojson): Outlines of regions, departments, arrondissements, cantons and communes of France (mainland and overseas departments) in GeoJSON format
 * [zg3d](https://data.zagreb.hr/dataset/zg3d-2022-3d-model-gz): 3D models of existing buildings in the City of Zagreb, Croatia in GeoJSON (CSV and Excel also available).
 
+* [farout-expedition-cost-dataset-2027](https://github.com/founden-bot/farout-expedition-cost-dataset-2027): CC BY 4.0 WGS84 GeoJSON (plus CSV/JSON) of 661 verified global expeditions and adventure locations across 92 countries with coordinates, verified prices, permit rules and best months (live API at [farout.now/data](https://farout.now/data)).
+
 ### serialization
 
 * [python-geojson](https://github.com/frewsxcv/python-geojson): serialize geojson to/from python datatypes
