@@ -34,6 +34,8 @@ GeoJSON utilities that will make your life easier.
 
 
 
+* [tippecanoe](https://github.com/felt/tippecanoe): build vector tilesets from large GeoJSON datasets
+
 ### editors & viewers
 
 * [play.placemark.io](https://play.placemark.io/): web-based editor, supports many filetype imports & exports, operations
