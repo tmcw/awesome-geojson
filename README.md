@@ -31,9 +31,6 @@ GeoJSON utilities that will make your life easier.
 * [geojsontools](https://github.com/micolous/geojsontools): Python tools for manipulating GeoJSON files
 * [geojson-indoor-tools](https://github.com/armanjr/geojson-indoor-tools): Python tools for editing indoor GeoJSON features: adding room heights, building walls and creating doors
 * [geojson-shave](https://github.com/ben-n93/geojson-shave): a Python command-line tool for reducing the size of GeoJSON files.
-
-
-
 * [tippecanoe](https://github.com/felt/tippecanoe): build vector tilesets from large GeoJSON datasets
 
 ### editors & viewers
@@ -164,3 +161,7 @@ GeoJSON utilities that will make your life easier.
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/ )
 
 To the extent possible under law, [Tom MacWright](http://www.macwright.org) has waived all copyright and related or neighboring rights to this work.
+
+## Contributing
+
+Contributions to this document are disabled because of the people using AI agents to spam projects like this.
