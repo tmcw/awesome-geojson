@@ -1,22 +1,9 @@
 # Contribution Guidelines
 
-Please ensure your pull request adheres to the following guidelines:
+Contributions to this project have been turned off. It was a useful community resource for many years,
+but the recent flood of bulk-submitted LLM-generated spam PRs has made it untenable. If GitHub solves
+the problem, I will reenable contributions. For now, the list is frozen in time, which is fine because
+all of the recently-proposed additions were slop, pure junk.
 
-- Search previous suggestions before making a new one, as yours may be a duplicate.
-- Make sure your list is useful before submitting. That implies it having enough content and every item a good succinct description.
-- A link back to this list from yours, so users can discover more lists, would be appreciated.
-- Make an individual pull request for each suggestion.
-- Titles should be [capitalized](http://grammar.yourdictionary.com/capitalization/rules-for-capitalization-in-titles.html).
-- Use the following format: `[List Name](link)`
-- New categories or improvements to the existing categorization are welcome.
-- Check your spelling and grammar.
-- Make sure your text editor is set to remove trailing whitespace.
-- The pull request and commit should have a useful title.
-
-## Specific guidance
-
-- No LLM-written pull requests.
-- No fully LLM-generated projects. Using LLMs is fine but if something looks excessively vibecoded, it is not an appropriate addition.
-- Contributions of datasets must have known provenance and licensing.
-
-Thank you for your suggestions!
+Please take your complaints to the people who are making GitHub unusable by using their agents to
+spam repos like this.
